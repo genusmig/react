@@ -1,0 +1,21 @@
+; LightBurn Core 2.0.05
+; GRBL device profile, absolute coords
+; Bounds: X10 Y14 to X87 Y47
+G00 G17 G40 G21 G54
+G90
+M4
+; Cut @ 1000 mm/min, 0% power
+M8
+G0 X87Y14
+; Layer C00
+G1 X10S0F1000
+G1 Y47
+G1 X87
+G1 Y14
+M9
+G1 S0
+M5
+G90
+; return to user-defined finish pos
+G0 X0Y0
+M2
